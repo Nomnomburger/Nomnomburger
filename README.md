@@ -1,10 +1,10 @@
 ### Hi there 👋😀
 
-My name is Winston, and I’m a Global Business & Digital Arts student at the University of Waterloo. As a product designer, I craft software and digital experiences that solve problems and delight users. I also enjoy cycling, manga, and photography!
+My name is Winston, and I’m an Industrial Design student at OCAD University in Toronto. As a product designer, I craft software and digital experiences that solve problems and delight users. I also enjoy cycling, travel, and photography!
 
-- 🔭 I’m currently working on the MuniSync project
-- 🌱 I’m currently learning SwiftUI
-- 🔗 Visit my website at https://www.winstonzhao.ca
+- 🔭 I’m currently working on Sauto, a cooking app
+- 🌱 Optimizing my agentic workflows
+- 🔗 Visit my website at [winston.studio](https://winston.studio)
 
 <!--
 **Nomnomburger/Nomnomburger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
