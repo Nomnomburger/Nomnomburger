@@ -3,10 +3,10 @@
 My name is Winston, and I’m an Industrial Design student at OCAD University in Toronto. As a product designer, I craft software and digital experiences that solve problems and delight users. I also enjoy cycling, travel, and photography.
 
 - 🔭 I’m currently working on Sauto, a cooking app
-- 🌱 Always planning my next trip
 - 🇸🇪 Design @ [Newly](https://newly.app) S26, built new platform and [Run Cloud](https://run.cloud)
 - 📂 Prev. @ various startups incl. [TextQL](https://textql.com) & [Yelo](https://rideyelo.com)
-- ✏️ Left GBDA @ Waterloo because I learned absolutely nothing
+- 📎 Left GBDA @ Waterloo because I learned absolutely nothing
+- 🌱 Always planning my next trip
 - 🔗 Visit my website at [winston.studio](https://winston.studio)
 
 <!--
