@@ -6,7 +6,7 @@ My name is Winston, and I’m an Industrial Design student at OCAD University in
 - 🌱 Always planning my next trip
 - 🇸🇪 Design @ [Newly](https://newly.app) S26, built new platform and [Run Cloud](https://run.cloud)
 - 📂 Prev. @ various startups incl. [TextQL](https://textql.com) & [Yelo](https://rideyelo.com)
-- ✏️ Transferred out of GBDA @ Waterloo because I learned absolutely nothing
+- ✏️ Left GBDA @ Waterloo because I learned absolutely nothing
 - 🔗 Visit my website at [winston.studio](https://winston.studio)
 
 <!--
